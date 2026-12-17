@@ -36,14 +36,14 @@ window.RESUME = {
   // 首屏四个数字 —— 全部来自本地与仓库实测，没有估的
   stats: [
     { value: '3',   label: 'GitHub 置顶工程', note: '已公开部署与文档完备' },
-    { value: '79',  label: '自动化单元测试',   note: 'memloom v0.1.4 · 全绿' },
+    { value: '89',  label: '自动化单元测试',   note: 'memloom v0.2.0 · 全绿' },
     { value: '279', label: 'AI 会话知识索引',  note: 'Obsidian 自动化日更' },
     { value: '11',  label: '支代码直出短片',   note: '抖音 @晨雨安 · 获赞 706' }
   ],
 
   about: [
     '我是尉城源，宁波大学材料科学与化学工程学院 2026 级本科生。职业方向明确为技术实习与软件工程就业，主攻 AI 应用开发、Python 工具链与 Web 自动化工程。',
-    '坚持「先预测、再实跑、用自动化验证兜底」：从 C 语言 14/14 笔算对照，到为开源 CLI 编写 79 项单测与 7 道发布预检闸门，再用无头 Chromium（CDP）验收网页布局与 PDF 导出。',
+    '坚持「先预测、再实跑、用自动化验证兜底」：从 C 语言 14/14 笔算对照，到为开源 CLI 编写 89 项单测与 7 道发布预检闸门，再用无头 Chromium（CDP）验收网页布局与 PDF 导出。',
     '不止步于对话式使用 AI，而是自建 API 中转、MCP 协议与定时自动化管线，把 AI 嵌入编码工作流、知识图谱、交互物理仿真与音视频渲染链路。'
   ],
 
@@ -104,15 +104,15 @@ window.RESUME = {
   projects: [
     {
       name: 'memloom',
-      subtitle: '把 AI 会话织成 Obsidian 记忆库',
+      subtitle: 'Obsidian 记忆库 + Web 检索台',
       tags: ['Python', '开源 CLI', '零依赖', 'Obsidian'],
-      desc: '将 DSH / Claude Code / Codex / Antigravity 会话构建为可检索双链 Obsidian 库，负责设计、聚类规则与测试发布。',
+      desc: '将 DSH / Claude Code / Codex / Antigravity 会话构建为可检索双链 Obsidian 库与本地 Web 检索台，负责架构设计与测试发布。',
       points: [
-        '纯 Python 3.9+ 标准库实现（零依赖），规则抽取实现增量解析与逐字节幂等输出。',
-        '目录与共享文件并查集聚类；实测 176 会话 → 260 页（冷跑 15–17s，命中缓存 ~5.6s）。',
-        '79 项单测全绿 + 7 道发布预检闸门（防路径泄漏 / 编码 / 幂等）+ GitHub Actions CI。'
+        '纯 Python 3.9+ 标准库实现（零依赖），默认确定性规则抽取，并支持可选 --enrich 主题摘要增强。',
+        '内置 memloom serve 只读 Web 检索台（全文搜索、活跃分布与双链跳转）；实测 176 会话 → 260 页。',
+        '89 项单测全绿 + 7 道发布预检闸门（防路径泄漏 / 编码 / 幂等）+ GitHub Actions CI。'
       ],
-      metric: 'v0.1.4 · 79 项单测全绿 · 4 端适配器',
+      metric: 'v0.2.0 · 89 项单测全绿 · 内置 Web 台',
       link: { label: 'GitHub', href: 'https://github.com/KrLito7/memloom' }
     },
     {
@@ -187,7 +187,7 @@ window.RESUME = {
 
   roadmap: [
     { when: '求职方向', text: 'AI 应用开发 / Agent 工程实习（Python + JS/TS 全栈优先），Python 后端 / 自动化开发次之' },
-    { when: '项目进阶', text: '推进 memloom v0.2 社区化，并构建带 FastAPI 后端、数据库与 Docker 部署的在线全栈 AI 服务' },
+    { when: '项目进阶', text: '持续扩展 memloom 社区生态，并构建带 FastAPI 后端、数据库与 Docker 部署的在线全栈 AI 服务' },
     { when: '基础与协作', text: '系统补齐数据结构与算法（C / Python 刷题）及网络/OS/数据库基础，向活跃开源项目提交真实 PR' }
   ],
 
