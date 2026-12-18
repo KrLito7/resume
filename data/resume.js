@@ -6,7 +6,7 @@
         （页脚按钮 或 按键盘 P 键 可以一键高亮所有占位内容）。
 
    本版内容来源：Obsidian 知识库里的「个人信息资产库.md」（标注【已确认】的条目）
-     + 实际交付过的 GitHub 开源项目与自动化工程（memloom / phantom-jam / resume /
+     + 实际交付过的 GitHub 开源项目与自动化工程（memloom / trendlens / phantom-jam / resume /
        大肥鱼 QQ 机器人 / 社媒自动化 / 习惯打卡 / 代码直出科普短片）。
    还没有的东西一律标 ph: true，不编。
    ========================================================================== */
@@ -35,25 +35,25 @@ window.RESUME = {
 
   // 首屏四个数字 —— 全部来自本地与仓库实测，没有估的
   stats: [
-    { value: '3',   label: 'GitHub 置顶工程', note: '已公开部署与文档完备' },
-    { value: '89',  label: '自动化单元测试',   note: 'memloom v0.2.0 · 全绿' },
-    { value: '279', label: 'AI 会话知识索引',  note: 'Obsidian 自动化日更' },
-    { value: '11',  label: '支代码直出短片',   note: '抖音 @晨雨安 · 获赞 706' }
+    { value: '4',   label: 'GitHub 公开工程', note: 'CLI / FastAPI 全栈 / 物理仿真' },
+    { value: '103', label: '自动化测试全绿',  note: 'memloom 89 + trendlens 14' },
+    { value: '279', label: 'AI 会话知识索引', note: 'Obsidian 自动化日更' },
+    { value: '11',  label: '支代码直出短片',  note: '抖音 @晨雨安 · 获赞 706' }
   ],
 
   about: [
-    '我是尉城源，宁波大学材料科学与化学工程学院 2026 级本科生。职业方向明确为技术实习与软件工程就业，主攻 AI 应用开发、Python 工具链与 Web 自动化工程。',
-    '坚持「先预测、再实跑、用自动化验证兜底」：从 C 语言 14/14 笔算对照，到为开源 CLI 编写 89 项单测与 7 道发布预检闸门，再用无头 Chromium（CDP）验收网页布局与 PDF 导出。',
-    '不止步于对话式使用 AI，而是自建 API 中转、MCP 协议与定时自动化管线，把 AI 嵌入编码工作流、知识图谱、交互物理仿真与音视频渲染链路。'
+    '我是尉城源，宁波大学材料科学与化学工程学院 2026 级本科生。职业方向明确为技术实习与软件工程就业，主攻 AI 应用开发、Python 工具链与全栈工程。',
+    '坚持「先预测、再实跑、用自动化验证兜底」：从 C 语言 14/14 笔算对照，到为开源 CLI 与 FastAPI 全栈项目编写 103 项自动化测试、发布预检闸门，再用无头 Chromium / Edge（CDP）验收页面与 PDF 导出。',
+    '不止步于对话式使用 AI，而是自建 API 中转、MCP 协议、SSE 实时流后端与定时自动化管线，把 AI 嵌入编码工作流、知识图谱、开源架构分析与音视频渲染链路。'
   ],
 
   skills: [
     {
       group: 'Python 与 C 编程',
       items: [
-        { name: 'Python 标准库工程（CLI / 缓存 / unittest）', level: 78 },
+        { name: 'Python 工程与全栈（CLI / FastAPI / SQLite / pytest）', level: 80 },
         { name: 'C 语言基础与 OJ 独立手写调试（gcc）', level: 65 },
-        { name: 'Git / GitHub 工作流（Tag / CI / Pages）', level: 74 },
+        { name: 'Git / GitHub 工作流（Tag / CI / Pages）', level: 76 },
         { name: '数据结构与算法（持续刷题补强中）', level: 52 }
       ]
     },
@@ -69,7 +69,7 @@ window.RESUME = {
     {
       group: 'Web 与渲染工程',
       items: [
-        { name: 'HTML / CSS / 原生 JS（深浅主题 / A4 打印）', level: 76 },
+        { name: 'HTML / CSS / 原生 JS（双主题 / SSE / A4 打印）', level: 78 },
         { name: 'Node.js + Playwright / CDP 无头浏览器验收', level: 76 },
         { name: '代码驱动音视频渲染（Canvas / ffmpeg）', level: 74 },
         { name: '微信小程序开发与审核上线流程', level: 60 }
@@ -94,7 +94,7 @@ window.RESUME = {
       summary: '主导选题规划、架构约束、测试验收与发布上线，与多 Agent 结对交付。',
       points: [
         '自建多模型 / 多 Agent 本地开发环境（中转、终端与定时任务），累计沉淀 279 会话索引。',
-        '公开交付 memloom、phantom-jam、resume-site，建立「单测 + 预检 + CDP 验收」规范。',
+        '公开交付 memloom、trendlens、phantom-jam、resume-site，建立「单测 + 预检 + CDP 验收」规范。',
         '落地微信转发助手、QQ 机器人、社媒只读巡检，能在受限沙箱与编码冲突下定位根因。',
         'C 语言手写编译与 NBU OJ 刷题坚持独立跑通，把常见报错模式沉淀为可检索踩坑卡片。'
       ]
@@ -114,6 +114,18 @@ window.RESUME = {
       ],
       metric: 'v0.2.0 · 89 项单测全绿 · 内置 Web 台',
       link: { label: 'GitHub', href: 'https://github.com/KrLito7/memloom' }
+    },
+    {
+      name: 'trendlens',
+      subtitle: 'GitHub Trending AI 架构雷达（FastAPI 全栈）',
+      tags: ['FastAPI', 'SQLite', 'SSE', 'Docker 模板'],
+      desc: '在线开源趋势分析工作台：支持 Trending 抓取分类、任意仓库异步拆解、SSE 实时推流与多用户隔离的 Markdown 精读笔记库。',
+      points: [
+        'FastAPI + SQLite（WAL）+ PBKDF2/HMAC 鉴权；支持 OpenAI 兼容网关四维架构分析与规则兜底。',
+        '后台线程调度 + EventSource 实时流 + 零 CDN 双主题 SPA；14 项 pytest 与无头 Edge 全链路通过。'
+      ],
+      metric: 'FastAPI + SSE · 14 项 pytest 全绿',
+      link: { label: 'GitHub', href: 'https://github.com/KrLito7/trendlens' }
     },
     {
       name: 'phantom-jam',
@@ -139,15 +151,16 @@ window.RESUME = {
       metric: '无人值守 · 故障自愈'
     },
     {
-      name: '社媒自动化管线',
-      subtitle: '无头浏览器 + 成片质检',
-      tags: ['CDP', 'Python', 'ffprobe', '风控克制'],
-      desc: '围绕内容运营与评论巡检搭建的只读采集回读流程，以及面向代码渲染视频的量化质检脚本。',
+      name: '社媒自动化与科普动画',
+      subtitle: '抖音 @晨雨安 · 无头采集与成片质检',
+      tags: ['CDP', 'Canvas / ffmpeg', 'ffprobe', '风控克制'],
+      desc: '围绕 @晨雨安 科普短片（11 支全代码绘制，获赞 706、最高播放 2939）构建渲染质检与评论只读巡检流程。',
       points: [
-        '双通道只读与发后回读校验（分享卡片、语音均 verified），避免高频写操作掉登录态。',
-        '用 ffprobe、帧差、亮像素占比与 ASR/OCR 质检成片，支撑抖音 @晨雨安 11 支作品交付。'
+        '双通道只读与发后回读核实（分享卡片、语音 verified），用 ffprobe、帧差、亮像素占比与 ASR/OCR 质检成片。',
+        '从脚本分镜拼图到流量复盘持续迭代节奏字号，兼顾跨工具链路稳定性与防风控策略。'
       ],
-      metric: '发后回读核实 · 量化成片质检'
+      metric: '11 支代码短片 · 量化成片质检',
+      link: { label: '抖音主页', href: 'https://www.douyin.com/user/MS4wLjABAAAAEExWmjHUMHrEsZ2ouTjaChdMiBiREBxl8q2dtS0IhbPEIQg-8EV-gntBHmfDCYq2' }
     },
     {
       name: '习惯打卡工具',
@@ -159,17 +172,6 @@ window.RESUME = {
         '走通小程序注册、真机预览与审核命名合规迭代。'
       ],
       metric: '网页版 + 小程序 · 走通审核流'
-    },
-    {
-      name: '代码科普短片',
-      subtitle: '抖音 @晨雨安 · 程序化动画',
-      tags: ['Canvas', 'Node.js', 'ffmpeg', '内容运营'],
-      desc: '从脚本、分镜、逐帧绘制到音画合成与流量复盘，将科学概念转为代码可复现动画。',
-      points: [
-        '11 支成片全由代码逐帧绘制，累计获赞 706、单条最高播放 2939。',
-        '建立分镜拼图预览（sheet）与发布后评论/流量复盘习惯，持续迭代字号与节奏。'
-      ],
-      link: { label: '抖音主页', href: 'https://www.douyin.com/user/MS4wLjABAAAAEExWmjHUMHrEsZ2ouTjaChdMiBiREBxl8q2dtS0IhbPEIQg-8EV-gntBHmfDCYq2' }
     }
   ],
 
@@ -187,7 +189,7 @@ window.RESUME = {
 
   roadmap: [
     { when: '求职方向', text: 'AI 应用开发 / Agent 工程实习（Python + JS/TS 全栈优先），Python 后端 / 自动化开发次之' },
-    { when: '项目进阶', text: '持续扩展 memloom 社区生态，并构建带 FastAPI 后端、数据库与 Docker 部署的在线全栈 AI 服务' },
+    { when: '项目进阶', text: '持续完善 memloom 与 trendlens（在 Docker 安装完成后完成镜像构建实测与在线云部署）' },
     { when: '基础与协作', text: '系统补齐数据结构与算法（C / Python 刷题）及网络/OS/数据库基础，向活跃开源项目提交真实 PR' }
   ],
 
@@ -195,7 +197,7 @@ window.RESUME = {
     {
       title: '开源与主页',
       items: [
-        'GitHub 主页：github.com/KrLito7（置顶 memloom · phantom-jam · resume）',
+        'GitHub 主页：github.com/KrLito7（memloom · trendlens · phantom-jam · resume）',
         '工程原则：零不必要依赖 · 确定性优先 · 发布前必过自动化核验'
       ]
     },
@@ -211,6 +213,7 @@ window.RESUME = {
   reading: [
     { label: 'GitHub 主页 · KrLito7', href: 'https://github.com/KrLito7', note: '置顶项目与近期动态' },
     { label: 'memloom 架构与适配器文档', href: 'https://github.com/KrLito7/memloom', note: '增量构建与并查集聚类实现' },
+    { label: 'trendlens 全栈架构与 API', href: 'https://github.com/KrLito7/trendlens', note: 'FastAPI + SQLite + SSE 实时拆解' },
     { label: '《C Primer Plus》第 6 版', note: '夯实指针、内存与结构化编程基础' }
   ],
 
