@@ -117,15 +117,15 @@ window.RESUME = {
     },
     {
       name: 'trendlens',
-      subtitle: 'GitHub Trending AI 架构雷达（FastAPI 全栈）',
+      subtitle: 'GitHub Trending AI 架构雷达（FastAPI · 在线版）',
       tags: ['FastAPI', 'SQLite', 'SSE', 'Docker 模板'],
       desc: '在线开源趋势分析工作台：支持 Trending 抓取分类、任意仓库异步拆解、SSE 实时推流与多用户隔离的 Markdown 精读笔记库。',
       points: [
         'FastAPI + SQLite（WAL）+ PBKDF2/HMAC 鉴权；支持 OpenAI 兼容网关四维架构分析与规则兜底。',
-        '后台线程调度 + EventSource 实时流 + 零 CDN 双主题 SPA；14 项 pytest 与无头 Edge 全链路通过。'
+        'SSE 实时流 + 零 CDN 双主题 SPA；已上线 GitHub Pages 与 HF Space 交互版，14 项 pytest 全绿。'
       ],
-      metric: 'FastAPI + SSE · 14 项 pytest 全绿',
-      link: { label: 'GitHub', href: 'https://github.com/KrLito7/trendlens' }
+      metric: 'Live Demo · 14 项 pytest 全绿',
+      link: { label: '在线试玩', href: 'https://krlito7.github.io/trendlens/' }
     },
     {
       name: 'phantom-jam',
@@ -189,7 +189,7 @@ window.RESUME = {
 
   roadmap: [
     { when: '求职方向', text: 'AI 应用开发 / Agent 工程实习（Python + JS/TS 全栈优先），Python 后端 / 自动化开发次之' },
-    { when: '项目进阶', text: '持续完善 memloom 与 trendlens（在 Docker 安装完成后完成镜像构建实测与在线云部署）' },
+    { when: '项目进阶', text: 'trendlens 已上线 GitHub Pages 与 HF Space 交互版；继续完善 memloom 并在安装 Docker 后完成容器实测' },
     { when: '基础与协作', text: '系统补齐数据结构与算法（C / Python 刷题）及网络/OS/数据库基础，向活跃开源项目提交真实 PR' }
   ],
 
@@ -213,7 +213,7 @@ window.RESUME = {
   reading: [
     { label: 'GitHub 主页 · KrLito7', href: 'https://github.com/KrLito7', note: '置顶项目与近期动态' },
     { label: 'memloom 架构与适配器文档', href: 'https://github.com/KrLito7/memloom', note: '增量构建与并查集聚类实现' },
-    { label: 'trendlens 全栈架构与 API', href: 'https://github.com/KrLito7/trendlens', note: 'FastAPI + SQLite + SSE 实时拆解' },
+    { label: 'trendlens 源码仓库与全栈 API', href: 'https://github.com/KrLito7/trendlens', note: 'FastAPI + SQLite + SSE（含在线静态体验）' },
     { label: '《C Primer Plus》第 6 版', note: '夯实指针、内存与结构化编程基础' }
   ],
 
