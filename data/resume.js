@@ -36,14 +36,14 @@ window.RESUME = {
   // 首屏四个数字 —— 全部来自本地与仓库实测，没有估的
   stats: [
     { value: '4',   label: 'GitHub 公开工程', note: 'CLI / FastAPI 全栈 / 物理仿真' },
-    { value: '103', label: '自动化测试全绿',  note: 'memloom 89 + trendlens 14' },
+    { value: '118', label: '自动化测试全绿',  note: 'memloom 89 + trendlens 29' },
     { value: '279', label: 'AI 会话知识索引', note: 'Obsidian 自动化日更' },
     { value: '11',  label: '支代码直出短片',  note: '抖音 @晨雨安 · 获赞 706' }
   ],
 
   about: [
     '我是尉城源，宁波大学材料科学与化学工程学院 2026 级本科生。职业方向明确为技术实习与软件工程就业，主攻 AI 应用开发、Python 工具链与全栈工程。',
-    '坚持「先预测、再实跑、用自动化验证兜底」：从 C 语言 14/14 笔算对照，到为开源 CLI 与 FastAPI 全栈项目编写 103 项自动化测试、发布预检闸门，再用无头 Chromium / Edge（CDP）验收页面与 PDF 导出。',
+    '坚持「先预测、再实跑、用自动化验证兜底」：从 C 语言 14/14 笔算对照，到为开源 CLI 与 FastAPI 全栈项目编写 118 项自动化测试、发布预检闸门，再用无头 Chromium / Edge（CDP）验收页面与 PDF 导出。',
     '不止步于对话式使用 AI，而是自建 API 中转、MCP 协议、SSE 实时流后端与定时自动化管线，把 AI 嵌入编码工作流、知识图谱、开源架构分析与音视频渲染链路。'
   ],
 
@@ -122,9 +122,9 @@ window.RESUME = {
       desc: '在线开源趋势分析工作台：支持 Trending 抓取分类、任意仓库异步拆解、SSE 实时推流与多用户隔离的 Markdown 精读笔记库。',
       points: [
         'FastAPI + SQLite（WAL）+ PBKDF2/HMAC 鉴权；OpenAI 兼容四维拆解与规则兜底。',
-        'Dockerfile 部署 Render 全栈（实时抓榜 16 仓）并配 Pages 零冷启动版，14 项 pytest 全绿。'
+        'Dockerfile 部署 Render 全栈（实时抓榜 16 仓）并配 Pages 零冷启动版，29 项 pytest 全绿。'
       ],
-      metric: 'Render 全栈 + Pages · 14 项 pytest',
+      metric: 'Render 全栈 + Pages · 29 项 pytest',
       link: { label: '在线试玩', href: 'https://krlito7.github.io/trendlens/' }
     },
     {
